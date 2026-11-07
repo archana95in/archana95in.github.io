@@ -270,8 +270,8 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-rai
   flex: none;
 }
 .hero-photo {
-  width: 180px;
-  height: 180px;
+  width: 140px;
+  height: 140px;
   border-radius: 999px;
   object-fit: cover;
   border: 2px solid var(--border);
@@ -722,7 +722,7 @@ main { counter-reset: section-count; }
   .hero-art-wrap { align-self: center; margin-top: 0.5rem; width: 220px; }
   .hero-art { width: 220px; height: 220px; }
   .hero-photo-wrap { align-self: center; margin-top: 0.5rem; }
-  .hero-photo { width: 140px; height: 140px; }
+  .hero-photo { width: 110px; height: 110px; }
 
   .timeline { overflow-x: auto; padding-bottom: 1rem; }
   .timeline-item { flex: 0 0 160px; }
