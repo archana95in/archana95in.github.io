@@ -1,24 +1,5 @@
 /* ---------- Custom properties ---------- */
 :root {
-  --bg: #0c0d10;
-  --bg-raised: #16181d;
-  --border: #2a2d34;
-  --text: #ece9e2;
-  --text-dim: #a7a39a;
-  --text-faint: #726e66;
-  --accent: #c9a227;
-  --accent-text: var(--accent);
-  --accent-2: #a8535a;
-  --on-accent: #14120a;
-  --header-bg: rgba(12, 13, 16, 0.85);
-  --selection-bg: rgba(201, 162, 39, 0.22);
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
-  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-  --max-width: 720px;
-}
-
-[data-theme="light"] {
   --bg: #faf8f3;
   --bg-raised: #f1ede2;
   --border: #ddd6c5;
@@ -31,6 +12,25 @@
   --on-accent: #faf8f3;
   --header-bg: rgba(250, 248, 243, 0.85);
   --selection-bg: rgba(138, 95, 18, 0.18);
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --max-width: 720px;
+}
+
+[data-theme="dark"] {
+  --bg: #0c0d10;
+  --bg-raised: #16181d;
+  --border: #2a2d34;
+  --text: #ece9e2;
+  --text-dim: #a7a39a;
+  --text-faint: #726e66;
+  --accent: #c9a227;
+  --accent-text: var(--accent);
+  --accent-2: #a8535a;
+  --on-accent: #14120a;
+  --header-bg: rgba(12, 13, 16, 0.85);
+  --selection-bg: rgba(201, 162, 39, 0.22);
 }
 
 /* ---------- Reset ---------- */
@@ -173,8 +173,8 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-rai
   border-color: var(--accent);
   color: var(--accent);
 }
-.theme-toggle .icon-sun { display: none; }
-.theme-toggle .icon-moon { display: block; }
+.theme-toggle .icon-sun { display: block; }
+.theme-toggle .icon-moon { display: none; }
 
 .nav-notes-btn {
   display: flex;
@@ -194,8 +194,8 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-rai
   color: var(--accent);
   text-decoration: none;
 }
-[data-theme="light"] .theme-toggle .icon-sun { display: block; }
-[data-theme="light"] .theme-toggle .icon-moon { display: none; }
+[data-theme="dark"] .theme-toggle .icon-sun { display: none; }
+[data-theme="dark"] .theme-toggle .icon-moon { display: block; }
 
 /* ---------- Scroll reveal ---------- */
 .reveal {
