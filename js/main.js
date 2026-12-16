@@ -16,13 +16,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var themeToggle = document.getElementById("themeToggle");
   themeToggle.addEventListener("click", function () {
-    var isDark = document.documentElement.getAttribute("data-theme") === "dark";
-    if (isDark) {
+    var isLight = document.documentElement.getAttribute("data-theme") === "light";
+    if (isLight) {
       document.documentElement.removeAttribute("data-theme");
-      localStorage.setItem("theme", "light");
-    } else {
-      document.documentElement.setAttribute("data-theme", "dark");
       localStorage.setItem("theme", "dark");
+    } else {
+      document.documentElement.setAttribute("data-theme", "light");
+      localStorage.setItem("theme", "light");
     }
   });
 
